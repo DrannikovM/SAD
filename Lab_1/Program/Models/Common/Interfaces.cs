@@ -17,21 +17,8 @@ namespace Program.Models.Common
     }
     public interface ILessonActivityHandler
     {
-        public IEnumerable<StudentsGroup> GetEligibleGroups(IEnumerable<StudentsGroup> allGroups)
-        {
-            return allGroups.SelectMany(g =>
-            {
-                if (g.Students.Count >= StudentsGroup.MinStudents)
-                    return new List<StudentsGroup>() { g };
-                return Enumerable.Empty<StudentsGroup>();
-            });
-        }
-        void UpdateAdmissionStatus(StudentsGroup group, Subject subject)
-        {
-            foreach (var student in group.Students)
-            {
-                student.HandleAdmissionChange(this, true);
-            }
-        }
+        IEnumerable<StudentsGroup> GetEligibleGroups(IEnumerable<StudentsGroup> allGroups);
+
+        void UpdateAdmissionStatus(StudentsGroup group, Subject subject);
     }
 }
