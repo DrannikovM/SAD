@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\common\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\common\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\logic\\datainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\logic\\datainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\logic\\consoleapp\\consoleapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\logic\\consoleapp\\consoleapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\logic\\universitymanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\logic\\universitymanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\entities\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\entities\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\common\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\common\\interfaces.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|c:\\users\\csgog\\downloads\\folders\\studys\\aps\\lab_1\\program\\models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E96B78-8C05-4DEF-BBB3-FE18E8314F25}|Program\\Program.csproj|solutionrelative:program\\models\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 192,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Common\\Enums.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Common\\Enums.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Common\\Enums.cs",
+              "RelativeToolTip": "Program\\Models\\Common\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T20:14:35.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Classroom.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Classroom.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Entities\\Classroom.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Classroom.cs",
+              "RelativeToolTip": "Program\\Models\\Entities\\Classroom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:42:49.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Program\\Models\\Entities\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:42:42.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Interfaces.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Common\\Interfaces.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Common\\Interfaces.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Common\\Interfaces.cs",
+              "RelativeToolTip": "Program\\Models\\Common\\Interfaces.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:42:26.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Person.cs",
+              "RelativeToolTip": "Program\\Models\\Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:42:15.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\DataInitializer.cs",
+              "RelativeDocumentMoniker": "Program\\Logic\\DataInitializer.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\DataInitializer.cs",
+              "RelativeToolTip": "Program\\Logic\\DataInitializer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwDAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:41:23.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Inventory.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Entities\\Inventory.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Inventory.cs",
+              "RelativeToolTip": "Program\\Models\\Entities\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:43:28.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Program\\Models\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Models\\Entities\\Student.cs",
+              "RelativeToolTip": "Program\\Models\\Entities\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T10:41:53.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConsoleApp.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\ConsoleApp\\ConsoleApp.cs",
+              "RelativeDocumentMoniker": "Program\\Logic\\ConsoleApp\\ConsoleApp.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\ConsoleApp\\ConsoleApp.cs",
+              "RelativeToolTip": "Program\\Logic\\ConsoleApp\\ConsoleApp.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAkwAsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:42:13.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UniversityManger.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\UniversityManger.cs",
+              "RelativeDocumentMoniker": "Program\\Logic\\UniversityManger.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Logic\\UniversityManger.cs",
+              "RelativeToolTip": "Program\\Logic\\UniversityManger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T19:36:12.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Program.cs",
+              "RelativeDocumentMoniker": "Program\\Program.cs",
+              "ToolTip": "C:\\Users\\csgog\\Downloads\\folders\\studys\\APS\\Lab_1\\Program\\Program.cs",
+              "RelativeToolTip": "Program\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T09:16:17.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
