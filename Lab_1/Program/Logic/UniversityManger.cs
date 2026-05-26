@@ -6,6 +6,7 @@ namespace Program.Logic
     public class UniversityManger
     {
         public event EventHandler<bool>? ToggleBusyState;
+        public event Action<Student>? OnStudentAdded;
         public List<Lesson> Lessons { get; } = new();
         public List<Teacher> Teachers { get; } = new();
         public List<Student> Students { get; } = new();
@@ -14,8 +15,7 @@ namespace Program.Logic
 
         public UniversityManger()
         {
-            Teachers.AddRange(DataInitializer.GenerateTeachers(5));
-            Classrooms.AddRange(DataInitializer.GenerateClassrooms());
+
         }
         public void StartLesson(LessonContext context)
         {
@@ -128,6 +128,11 @@ namespace Program.Logic
                 //return false;
             }
             //return true;
+        }
+        public void AddStudent(Student student)
+        {
+            Students.Add(student);
+            OnStudentAdded?.Invoke(student);
         }
     }
 }

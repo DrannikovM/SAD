@@ -17,6 +17,25 @@ namespace Program.Logic
         {
             var errors = new List<string>();
 
+            try
+            {
+                var teachers = GenerateTeachers(5);
+                foreach (var teacher in teachers)
+                {
+                    manager.Teachers.Add(teacher);
+                }
+
+                var classrooms = GenerateClassrooms();
+                foreach (var classroom in classrooms)
+                {
+                    manager.Classrooms.Add(classroom);
+                }
+            }
+            catch (Exception ex)
+            {
+                errors.Add($"Infrastructure seeding error: {ex.Message}");
+            }
+
             var groupsToCreate = new[]
             {
                 ("AB-001", 19, 1),
@@ -32,7 +51,10 @@ namespace Program.Logic
                 {
                     var group = GenerateGroup(name, count, course);
                     manager.Groups.Add(group);
-                    manager.Students.AddRange(group.Students);
+                    foreach (var student in group.Students)
+                    {
+                        manager.AddStudent(student);
+                    }
                 }
                 catch (Exception ex)
                 {
@@ -151,18 +173,6 @@ namespace Program.Logic
             for (int i = 0; i < 10; i++)
                 classroom.Inventory.AddItem(EquipmentType.PC);
             classrooms.Add(classroom);
-
-            //for (int i = 1; i <= roomTypes.Count(); i++)
-            //{
-            //    var type = roomTypes[i % roomTypes.Length];
-            //    Classroom classroom = CreateClassroom(type);
-
-            //    if (type == RoomType.ComputerClass)
-            //        for (int j = 0; j < 20; j++)
-            //            classroom.Inventory.AddItem(EquipmentType.PC);
-
-            //    classrooms.Add(classroom);
-            //}
 
             return classrooms;
         }

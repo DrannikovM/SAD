@@ -18,6 +18,14 @@ namespace Program.Logic.ConsoleApp
         public ConsoleApp(UniversityManger manager)
         {
             _manager = manager;
+
+            _manager.OnStudentAdded += (newStudent) =>
+            {
+                newStudent.Journal.OnGradeAdded += (sender, e) =>
+                {
+                    Log($"[OBSERVER] Студенту {e.Student.GetName()} виставлено оцінку {e.Grade} з предмету {e.Subject.Name} ({e.Activity})", ConsoleColor.Green);
+                };
+            };
         }
         public enum Scene {Main, Group, Lesson, Teacher, Classroom, Exit}
         public void Start()
@@ -41,7 +49,7 @@ namespace Program.Logic.ConsoleApp
                 }
                 catch (Exception ex)
                 {
-                    ShowError($"[Error]: {ex.Message}", ConsoleColor.Red);
+                    Log($"[Error]: {ex.Message}", ConsoleColor.Red);
                 }
             }
         }
@@ -176,19 +184,6 @@ namespace Program.Logic.ConsoleApp
                 Console.WriteLine(text);
                 index++;
             }
-
-            //int index = 1;
-            //int indexWidth = items.Count().ToString().Length;
-            //int leftPad = items.Count() & 10;
-            //foreach (var item in items)
-            //{
-            //    //string leftPad = new string(' ', leftPadding ?? 0);
-            //    string text = indexed == true
-            //        ? $"{index}. ".PadLeft(4) + $"{displaySelector(item)}"
-            //        : displaySelector(item);
-            //    Console.WriteLine(text);
-            //    index++;
-            //}
         }
         private T GetItemFromList<T>(IEnumerable<T> items, Func<T, string> selector = null, string? message = "Chose an option:") where T : class
         {
@@ -230,7 +225,7 @@ namespace Program.Logic.ConsoleApp
             Console.WriteLine(message);
             Console.ReadKey();
         }
-        public void ShowError(string message, ConsoleColor color)
+        public void Log(string message, ConsoleColor color)
         {
             Console.ForegroundColor = color;
             Console.WriteLine(message);

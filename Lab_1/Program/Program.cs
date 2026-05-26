@@ -15,7 +15,7 @@ namespace Program
             if (errors.Any())
             {
                 string report = $"Error during data initialization:\n" + string.Join("\n", errors);
-                app.ShowError(report, ConsoleColor.Red);
+                app.Log(report, ConsoleColor.Red);
             }
 
             app.Start();

@@ -6,8 +6,14 @@ namespace Program.Models.Entities
 {
     public class Journal
     {
+        private readonly Student _owner;
         private readonly Dictionary<Subject, Dictionary<ActivityType, List<int>>> _records = new();
         public Dictionary<Subject, Dictionary<ActivityType, List<int>>> Records { get => _records; }
+        public event EventHandler<GradeChangedEventArgs>? OnGradeAdded;
+        public Journal(Student owner)
+        {
+            _owner = owner;
+        }
         public void AddGrade(Subject subject, ActivityType activity, int grade)
         {
             if (!_records.ContainsKey(subject))
@@ -19,6 +25,8 @@ namespace Program.Models.Entities
                 _records[subject][activity] = new List<int>();
             }
             _records[subject][activity].Add(grade);
+
+            OnGradeAdded?.Invoke(this, new GradeChangedEventArgs(_owner, subject, activity, grade));
         }
         public string GetFormattedRecords()
         {
