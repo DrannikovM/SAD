@@ -42,12 +42,21 @@ namespace Program.Logic.ConsoleApp
             SelectionFlow(
                 "Removeing group",
                 _manager.Groups,
-                g => RemoveEntity(
-                    g,
-                    _manager.Groups,
-                    g => g.Name,
-                    g => g.ToString()
-                    ),
+                g =>
+                {
+                    if (!g.CanBeRemoved(out string error))
+                    {
+                        Log(error, ConsoleColor.Red);
+                        return;
+                    }
+                    RemoveEntity(
+                        g,
+                        _manager.Groups,
+                        g => g.Name,
+                        g => g.ToString()
+                        );
+                },
+                g => g.Name,
                 g => g.GetStatus()
                 );
         }
@@ -94,13 +103,18 @@ namespace Program.Logic.ConsoleApp
                     case 2: PromptChangeGroupName(group); break;
                     case 3: PromptChangeGroupCourse(group); break;
                     case 4:
-                            if (RemoveEntity(
-                                group,
-                                _manager.Groups,
-                                g => group.Name,
-                                g => g.ToString())
-                                ) return;
+                        if (!group.CanBeRemoved(out string error))
+                        {
+                            Log(error, ConsoleColor.Red);
                             break;
+                        }
+                        if (RemoveEntity(
+                            group,
+                            _manager.Groups,
+                            g => group.Name,
+                            g => g.ToString()
+                            )) return;
+                        break;
                     case 5:
                             if (!group.IsBusy) break;
                             SubmitFullGroup(group);
@@ -125,7 +139,7 @@ namespace Program.Logic.ConsoleApp
             }
             if (admissionErrors.Any())
             {
-                ShowError($"Followed students are not admitted to submission:\n\t{string.Join("\n\t", admissionErrors)}", ConsoleColor.Yellow);
+                Log($"Followed students are not admitted to submission:\n\t{string.Join("\n\t", admissionErrors)}", ConsoleColor.Yellow);
             }
         }
         public void GroupGeneratorFlow()

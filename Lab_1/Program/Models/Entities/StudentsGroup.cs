@@ -81,6 +81,17 @@ namespace Program.Models.Entities
             if (!_students.Contains(student)) throw new InvalidOperationException("The student is not in this group.");
             _students.Remove(student);
         }
+        public bool CanBeRemoved(out string errorMessage)
+        {
+            if (Students?.Any() == true)
+            {
+                errorMessage = $"Cannot remove group '{Name}' because it contains {Students.Count} students! Please, reassign or remove students individually first.";
+                return false;
+            }
+
+            errorMessage = string.Empty;
+            return true;
+        }
         public virtual void HandleStateChange(object? sender, bool state)
         {
             if (IsBusy != state)
