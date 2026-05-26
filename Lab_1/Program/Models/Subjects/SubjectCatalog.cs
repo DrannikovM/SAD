@@ -84,7 +84,14 @@ namespace Program.Models.Subjects
             _subjects.Add(english.Name, english);
             _subjects.Add(architecture.Name, architecture);
         }
-        public static Subject Get(string name) => _subjects[name];
-        //public static Subject Get(Subject subject) => _subjects.TryGetValue(subject.Name, );
+        public static Subject Get(string name)
+        {
+            if (_subjects.TryGetValue(name, out var existingSubject))
+            {
+                return existingSubject;
+            }
+
+            throw new KeyNotFoundException($"Subject '{name}' is not registered in the SubjectCatalog.");
+        }
     }
 }
